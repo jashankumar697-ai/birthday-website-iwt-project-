@@ -1,0 +1,113 @@
+
+/* General Styling */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f9ff;
+    color: #1e3a5f;
+}
+
+/* Navbar */
+
+.navbar {
+    background-color: white;
+    padding: 15px;
+}
+
+.navbar-brand {
+    color: #1261a0;
+}
+
+/* Hero Section */
+
+.hero {
+    background: linear-gradient(to right, #dceeff, #ffffff);
+    padding: 70px 20px;
+}
+
+.hero h1 {
+    color: #0866b2;
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.hero h2 {
+    margin-top: 20px;
+    color: #174b7a;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 20px auto;
+    font-size: 18px;
+}
+
+/* Birthday Image */
+
+.birthday-img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid white;
+    box-shadow: 0 4px 15px rgba(0, 80, 150, 0.2);
+}
+
+/* Button */
+
+.btn-primary {
+    background-color: #0878c9;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+}
+
+/* Section Heading */
+
+.section-heading {
+    color: #0866b2;
+    font-weight: bold;
+}
+
+/* Wishes Box */
+
+.wish-box {
+    background-color: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 80, 150, 0.1);
+}
+
+.wish-box p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Birthday Cards */
+
+.birthday-card {
+    border: none;
+    border-radius: 15px;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0, 80, 150, 0.1);
+    transition: 0.3s;
+}
+
+.birthday-card:hover {
+    transform: translateY(-8px);
+}
+
+.birthday-card h4 {
+    color: #0878c9;
+}
+
+/* Footer */
+
+footer {
+    background-color: #1261a0;
+    color: white;
+    padding: 25px;
+    margin-top: 50px;
+}
